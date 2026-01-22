@@ -1,0 +1,18 @@
+text,sentiment
+good product,Positive
+excellent service,Positive
+very happy,Positive
+awesome experience,Positive
+fast delivery,Positive
+
+bad product,Negative
+worst service,Negative
+very slow,Negative
+angry about delay,Negative
+not working,Negative
+
+okay product,Neutral
+average quality,Neutral
+fine service,Neutral
+normal experience,Neutral
+nothing special,Neutral
